@@ -1,0 +1,20 @@
+body{
+    background-color: aliceblue;
+    text-align: center ;
+}
+
+
+.card{
+    margin: 5px;
+    display: inline-block;
+    background-color:white ;
+    padding: 20px;
+    border-radius: 20px;
+
+}
+
+.button{
+    padding: 10px;
+    background-color: orange;
+    border-radius: 50;
+}
